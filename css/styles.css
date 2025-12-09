@@ -531,6 +531,7 @@ button {
 }
 .input-wrapper {
   position: relative;
+  display: block;
 }
 .form-input {
   border: 1px solid rgba(46, 47, 66, 0.4);
